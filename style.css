@@ -1,0 +1,93 @@
+.container{
+    display: flex;
+    font-size: 50px;
+    color: white;
+    height: 50vh;
+}
+.box1{
+    background-color: blue;
+}
+.box2{
+    background-color: red;
+}
+.box3{
+    background-color: aqua;
+}
+.container2{
+    display: flex;
+    font-size: 50px;
+    margin-top: 2%;
+    color: white;
+    flex-direction: column;
+}
+.boxV1{
+    background-color: purple;
+}
+.boxV2{
+    background-color: rgb(255, 230, 0);
+}
+.boxV3{
+    background-color: rgba(255, 123, 0, 0.76);
+}
+.container3{
+    margin-top: 2%;
+    display: flex;
+    font-size: 20px;
+    gap: 50px;
+    flex-direction: column;
+    color: white;
+}
+.b1{
+    background-color: gold;
+}
+.b2{
+    background-color: black;
+}
+.b3{
+    background-color: chartreuse;
+}
+.container4{
+    margin-top: 2%;
+    display: flex;
+    font-size: 50px;
+    color: grey;
+    height: 10vh;
+    background-color: aqua;
+    padding-left: 50px;
+    padding-top: 60px;
+    padding-bottom: 45px;
+    padding-right: 125px;
+    gap: 20px;
+    justify-content: start;
+    flex-wrap: wrap;
+    border-radius: 1%;
+    border-width: 10px;
+    border-color: black;
+}
+body{
+    background-color: rgb(6, 6, 27);
+    color: white;
+}
+img{
+    width: 75px;
+}
+.container5{
+    font-size: 16px;
+    color: white;
+    margin-top: 2%;
+    display:flex;
+    gap: 15px;
+    margin-left: 80px;
+}
+.zn{
+    padding-left: 800px;
+}
+.b4{
+    background-color: rgb(25, 48, 48);
+}
+.b5{
+    background-color: rgb(10, 71, 53);
+}
+.b6{
+    background-color: rgb(41, 4, 4);
+}
